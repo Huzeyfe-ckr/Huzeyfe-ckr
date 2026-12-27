@@ -1,8 +1,8 @@
 # Licences des données
 
-- `glyphes.json` : tracés extraits de **Playfair Display** (Copyright 2017 The Playfair Display Project Authors, https://github.com/clauseggers/Playfair-Display) et d'**Urbanist** (Copyright 2021 The Urbanist Project Authors, https://github.com/coreyhu/Urbanist), sous SIL Open Font License 1.1, reproduite plus bas.
+- `glyphes.json` : tracés extraits d'**Urbanist** (Copyright 2021 The Urbanist Project Authors, https://github.com/coreyhu/Urbanist), sous SIL Open Font License 1.1, reproduite plus bas.
 - `logos.json` : [Simple Icons](https://simpleicons.org), sous CC0. Les logos restent des marques de leurs propriétaires.
-- `pieces.json` : jeu « cburnett » de [Colin M.L. Burnett](https://en.wikipedia.org/wiki/User:Cburnett), sous GPLv2+.
+- `terre.json` : points calculés à partir des contours de [Natural Earth](https://www.naturalearthdata.com), domaine public.
 
 ---
 

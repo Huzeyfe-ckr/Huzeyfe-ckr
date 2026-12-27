@@ -5,20 +5,12 @@ import { readFileSync, writeFileSync } from 'node:fs'
 const lire = (nom) => JSON.parse(readFileSync(new URL(`./donnees/${nom}.json`, import.meta.url)))
 const polices = lire('glyphes')
 export const logos = lire('logos')
-export const pieces = lire('pieces')
+export const terre = lire('terre')
 
-// Couleurs reprises du portfolio
+// Bleu nuit en thème sombre, ciel clair en thème clair
 export const themes = {
-  sombre: {
-    fond: '#17150F', panneau: '#221F17', bord: '#3D3625', encre: '#FFFDF5', doux: '#BDB59D',
-    or: '#F0CB58', accent: '#F0CB58', surOr: '#2A2414', piste: '#39331F', creux: '#1C1912',
-    livres: ['#8A6B1F', '#E8D08A', '#5E5130', '#C79A2B', '#F4E7B5', '#76602A'],
-  },
-  clair: {
-    fond: '#FFFDF5', panneau: '#FBF5DF', bord: '#E6DAB0', encre: '#2A2414', doux: '#6B5F40',
-    or: '#E8BE45', accent: '#8A6408', surOr: '#2A2414', piste: '#EFE4BE', creux: '#F4EBCB',
-    livres: ['#B8860B', '#E8D08A', '#8C7842', '#D9A92F', '#6B5110', '#CDB56B'],
-  },
+  sombre: { fond: '#0A0F1F', globe: ['#1A2745', '#0D1428'], halo: '#3E7BFA', bord: '#1E2A45', encre: '#F4F7FF', doux: '#9AA8C7', accent: '#6EA8FF', surAccent: '#08101F', point: '#BFD4FF', piste: '#1B2640', capsule: '#121A30', etoile: '#FFFFFF' },
+  clair: { fond: '#F6F9FF', globe: ['#FFFFFF', '#DFE9FB'], halo: '#8DB4FF', bord: '#D5E0F3', encre: '#0E1730', doux: '#536180', accent: '#1F5FD6', surAccent: '#FFFFFF', point: '#2F4C8F', piste: '#DDE6F6', capsule: '#FFFFFF', etoile: '#9DB6E6' },
 }
 
 export const n = (v) => String(Math.round(v * 10) / 10)
@@ -68,20 +60,11 @@ export function lignes(chaine, max, taille, police = 'texte') {
   return resultat
 }
 
-export const billes = `<radialGradient id="or" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#F9E9B0"/><stop offset=".45" stop-color="#F0CB58"/><stop offset="1" stop-color="#B5871B"/></radialGradient><radialGradient id="champagne" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFFBEA"/><stop offset=".5" stop-color="#E8D08A"/><stop offset="1" stop-color="#B99B4C"/></radialGradient><radialGradient id="ivoire" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#FBF1D0"/><stop offset="1" stop-color="#CDB878"/></radialGradient>`
-
-// Courbes exactes d'une chute libre : montée qui ralentit, descente qui accélère
-export const MONTE = 'cubic-bezier(.333,.667,.667,1)'
-export const TOMBE = 'cubic-bezier(.333,0,.667,.333)'
-
-export const fleche = (x, y, couleur) =>
-  `<path d="M${n(x)} ${n(y)}h13m-5-5 5 5-5 5" fill="none" stroke="${couleur}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`
-
 export const logo = (nom, x, y, taille, couleur) =>
   `<path transform="translate(${n(x)} ${n(y)}) scale(${taille / 24})" d="${logos[nom]}"${couleur ? ` fill="${couleur}"` : ''}/>`
 
 export function ecrire(nom, { l, h, marge = 0, titre, style = '', defs = '', contenu }) {
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${-marge} ${-marge} ${l + 2 * marge} ${h + 2 * marge}" width="${l + 2 * marge}" height="${h + 2 * marge}" role="img"><title>${titre}</title><style>${style.replace(/\s*\n\s*/g, '')}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>${billes}${defs}</defs>${contenu}</svg>\n`
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${-marge} ${-marge} ${l + 2 * marge} ${h + 2 * marge}" width="${l + 2 * marge}" height="${h + 2 * marge}" role="img"><title>${titre}</title><style>${style.replace(/\s*\n\s*/g, '')}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>${defs}</defs>${contenu}</svg>\n`
   writeFileSync(new URL(`../assets/${nom}.svg`, import.meta.url), svg)
   return `${nom}.svg ${(svg.length / 1024).toFixed(0)} Ko`
 }
