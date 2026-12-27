@@ -19,10 +19,4 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/technologies-sombre.svg"><img src="assets/technologies-clair.svg" width="840" alt="Front-end : React, Next.js, TypeScript, JavaScript, Three.js, GSAP, Tailwind CSS, Sass, HTML5, CSS3, Vite. Back-end : PHP, Symfony, MySQL, SQL. Outils : Docker, Git, GitHub, Vercel. Design et 3D : Figma, Photoshop, Illustrator, After Effects, Canva, Blender."></picture>
 </p>
 
-## Activité
-
-<p align="center">
-  <a href="https://github.com/Huzeyfe-ckr?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activite-sombre.svg"><img src="assets/activite-clair.svg" width="840" alt="Contributions, jours actifs, dépôts publics et langages les plus utilisés"></picture></a>
-</p>
-
 Disponible pour des missions freelance et des opportunités. [N'hésite pas à m'écrire](mailto:cakirhuzeyfe87@gmail.com).
