@@ -1,3 +1,6 @@
+Salut, moi c'est Huzeyfe. Je suis en troisième année de BUT MMI, parcours développement web, et je construis des applications de la maquette à la mise en ligne.
+
+
 <p align="center">
   <a href="https://cakirhuzeyfe.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.svg"><img src="assets/banniere-clair.svg" width="840" alt="Huzeyfe Cakir, développeur web à Limoges, disponible en freelance"></picture></a>
 </p>
@@ -8,7 +11,6 @@
   <a href="https://www.linkedin.com/in/huzeyfe-cakir-060260328"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-sombre.svg"><img src="assets/contact-linkedin-clair.svg" alt="LinkedIn"></picture></a>
 </p>
 
-Salut, moi c'est Huzeyfe. Je suis en troisième année de BUT MMI, parcours développement web, et je construis des applications de la maquette à la mise en ligne.
 
 
 ## Technologies
