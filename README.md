@@ -1,4 +1,4 @@
-Salut, moi c'est Huzeyfe. Je suis en troisième année de BUT MMI, parcours développement web, et je construis des applications de la maquette à la mise en ligne.
+
 
 
 <p align="center">
