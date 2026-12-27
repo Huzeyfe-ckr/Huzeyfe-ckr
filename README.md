@@ -10,60 +10,6 @@
 
 Salut, moi c'est Huzeyfe. Je suis en troisième année de BUT MMI, parcours développement web, et je construis des applications de la maquette à la mise en ligne.
 
-## Projets
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://huzeyfe-ckr.github.io/Wallet/"><img src="assets/captures/wallet.jpg" width="100%" alt="Capture d'écran de Wallet"></a>
-<br>
-<b>Wallet</b><br>
-Mon budget de stage en Turquie : je gagne en euros, je dépense en livres.<br>
-<sub>React, TypeScript, Vite</sub><br>
-<a href="https://huzeyfe-ckr.github.io/Wallet/">Ouvrir l'app</a> · <a href="https://github.com/Huzeyfe-ckr/Wallet">Voir le code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://huzeyfe-ckr.github.io/MusicApp/"><img src="assets/captures/platine.jpg" width="100%" alt="Capture d'écran de Platine"></a>
-<br>
-<b>Platine</b><br>
-Une platine vinyle pour écouter ses playlists YouTube dans le navigateur.<br>
-<sub>Next.js, React, TypeScript</sub><br>
-<a href="https://huzeyfe-ckr.github.io/MusicApp/">Ouvrir l'app</a> · <a href="https://github.com/Huzeyfe-ckr/MusicApp">Voir le code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Huzeyfe-ckr/FreeTube"><img src="assets/captures/freetube.jpg" width="100%" alt="Capture d'écran de FreeTube"></a>
-<br>
-<b>FreeTube</b><br>
-Une plateforme vidéo complète, de l'envoi du fichier au streaming adaptatif.<br>
-<sub>Next.js, Supabase, PostgreSQL, Docker</sub><br>
-<a href="https://github.com/Huzeyfe-ckr/FreeTube">Voir le code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://huzeyfe-ckr.github.io/ChessGameAnalizer/"><img src="assets/captures/echecs.jpg" width="100%" alt="Capture d'écran de Chess Game Analizer"></a>
-<br>
-<b>Chess Game Analizer</b><br>
-Stockfish analyse tes parties d'échecs et te montre le meilleur coup.<br>
-<sub>Next.js, Three.js, Stockfish</sub><br>
-<a href="https://huzeyfe-ckr.github.io/ChessGameAnalizer/">Ouvrir l'app</a> · <a href="https://github.com/Huzeyfe-ckr/ChessGameAnalizer">Voir le code</a>
-</td>
-</tr>
-</table>
-
-<details>
-<summary>Voir les autres projets</summary>
-<br>
-
-| Projet | Description | Liens |
-| --- | --- | --- |
-| **BookShare** | Donner ou vendre ses livres d'occasion, avec Symfony, MySQL et Docker | [Code](https://github.com/Huzeyfe-ckr/Projet-Librarie) |
-| **Secret Santa** | Un tirage au sort sur un seul téléphone qui circule, avec React et Tailwind CSS | [App](https://huzeyfe-ckr.github.io/Secret-Santa/) · [Code](https://github.com/Huzeyfe-ckr/Secret-Santa) |
-| **Zombie Shooter** | Un jeu de tir à la première personne, avec Unity et C# | [Code](https://github.com/Huzeyfe-ckr/Zombie_Shooter_Unity) |
-| **Post-It** | Un tableau de notes en liège, avec Next.js | [Code](https://github.com/Huzeyfe-ckr/Post-It) |
-| **Vitesse de frappe** | Un jeu pour taper plus vite, en JavaScript natif | [Jeu](https://huzeyfe-ckr.github.io/Vitesse_de_frappe/) · [Code](https://github.com/Huzeyfe-ckr/Vitesse_de_frappe) |
-
-</details>
 
 ## Technologies
 
